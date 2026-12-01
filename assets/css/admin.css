@@ -1,0 +1,41 @@
+/* DokimiAI SNS for WooCommerce — admin page. */
+.dokimiai-sns .dokimiai-sns-lead {
+	max-width: 720px;
+	font-size: 14px;
+}
+
+.dokimiai-sns .dokimiai-sns-card {
+	max-width: 720px;
+	margin-top: 16px;
+	padding: 4px 20px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.dokimiai-sns .dokimiai-sns-card ol {
+	margin-left: 1.5em;
+}
+
+.dokimiai-sns .dokimiai-sns-card li {
+	margin-bottom: 8px;
+}
+
+.dokimiai-sns .dokimiai-sns-status th {
+	width: 220px;
+}
+
+.dokimiai-sns .dokimiai-sns-actions {
+	margin: 16px 0 8px;
+}
+
+.dokimiai-sns .dokimiai-sns-inline-form {
+	display: inline-block;
+	margin: 0 8px 8px 0;
+}
+
+.dokimiai-sns .dokimiai-sns-pending {
+	padding: 8px 12px;
+	background: #f0f6fc;
+	border-left: 4px solid #72aee6;
+}

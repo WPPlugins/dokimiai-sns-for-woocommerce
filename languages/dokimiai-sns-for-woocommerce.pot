@@ -1,0 +1,248 @@
+# Copyright (C) 2026 WPKNET Inc.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DokimiAI SNS for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dokimiai-sns-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T02:58:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dokimiai-sns-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: dokimiai-sns-for-woocommerce.php
+#: includes/class-dokimiai-sns-admin.php:181
+msgid "DokimiAI SNS for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: dokimiai-sns-for-woocommerce.php
+msgid "https://sns.dokimiai.io/"
+msgstr ""
+
+#. Description of the plugin
+#: dokimiai-sns-for-woocommerce.php
+msgid "Connects your WooCommerce store to DokimiAI SNS (https://sns.dokimiai.io/), a service that prepares social media posts for your products, which you review and schedule before they are published. Requires a DokimiAI SNS account."
+msgstr ""
+
+#. Author of the plugin
+#: dokimiai-sns-for-woocommerce.php
+msgid "WPKNET Inc."
+msgstr ""
+
+#. Author URI of the plugin
+#: dokimiai-sns-for-woocommerce.php
+msgid "https://dokimiai.io/en/company/"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:37
+#: includes/class-dokimiai-sns-admin.php:38
+#: includes/class-dokimiai-sns-admin.php:193
+msgid "DokimiAI SNS"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:58
+msgid "Settings"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:75
+msgid "DokimiAI SNS for WooCommerce needs WooCommerce. Install and activate WooCommerce, then open WooCommerce > DokimiAI SNS to connect."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:106
+#: includes/class-dokimiai-sns-admin.php:402
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#. translators: 1: service URL, 2: privacy policy URL
+#: includes/class-dokimiai-sns-admin.php:177
+#, php-format
+msgid "This store uses DokimiAI SNS (%1$s) to prepare social media posts for its products. While the store is connected, it sends DokimiAI SNS the product names, category names, SKUs, product IDs, prices (in the store currency), image URLs, stock status, product page URLs, last-updated times and the store URL. No personal information about the customers of the store is sent. See the DokimiAI SNS privacy policy: %2$s"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:195
+msgid "This plugin is the WooCommerce connector for DokimiAI SNS (https://sns.dokimiai.io/), a service that prepares social media posts for your products. You review each post and schedule it in the DokimiAI SNS console before it is published. Using the service requires a DokimiAI SNS account."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:209
+msgid "DokimiAI SNS can connect only to stores served over https."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:212
+msgid "DokimiAI SNS currently accepts stores whose prices are in Japanese yen (JPY)."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:216
+msgid "Before you connect"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:217
+msgid "Nothing is sent until you click \"Connect to DokimiAI SNS\". After that:"
+msgstr ""
+
+#. translators: %s: service host name
+#: includes/class-dokimiai-sns-admin.php:223
+#, php-format
+msgid "A new tab opens %s with your store URL and the address of this page, so the service can register your store and send you back here. You create a DokimiAI SNS account or sign in there."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:228
+msgid "This plugin receives a connection key from the service and keeps it in your WordPress database."
+msgstr ""
+
+#. translators: %s: feed URL
+#: includes/class-dokimiai-sns-admin.php:233
+#, php-format
+msgid "For each published product, the plugin sends the product name, first category name, SKU, product ID, price including tax (in your store currency), image URLs, stock status, product page URL and last-updated time, together with your store URL, to %s: right after connecting, once a day, and whenever a product is saved, deleted or its stock status changes."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:239
+msgid "No personal information about your customers is sent: no customer, order or payment data."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:241
+msgid "Terms of service"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:243
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:251
+msgid "I agree to send the data above to DokimiAI SNS."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:255
+msgid "Connect to DokimiAI SNS"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:258
+msgid "Finish connecting in the new tab. This page reloads when you come back."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:261
+msgid "DokimiAI SNS is a paid service with a free period to try it. This plugin itself is free, and every feature in it works without payment."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:273
+msgid "Not yet"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:276
+msgid "Connected"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:280
+msgid "Store"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:284
+msgid "Connected since"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:288
+msgid "Last full product sync"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-dokimiai-sns-admin.php:294
+#, php-format
+msgid "(%d product)"
+msgid_plural "(%d products)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dokimiai-sns-admin.php:300
+msgid "Last product change sent"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:304
+msgid "Last error"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:308
+msgid "None"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:319
+msgid "Open the DokimiAI SNS console"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:324
+msgid "Send all products now"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:329
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:331
+msgid "Disconnecting deletes the connection key here and on the service, and stops sending products. Your DokimiAI SNS account is kept."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:347
+msgid "Connected. Your products are being sent to DokimiAI SNS."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:348
+msgid "Disconnected."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:349
+msgid "All products will be sent in a moment."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:366
+msgid "Please tick the box to agree before connecting."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:367
+msgid "The connection request expired or did not start on this site. Please click \"Connect\" again."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:368
+msgid "The connection code expired. Please click \"Connect\" again."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:369
+msgid "The store URL did not match the one being connected. Please click \"Connect\" again."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:370
+msgid "The service rejected the request. Please click \"Connect\" again."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:371
+msgid "The service returned an unexpected response. Please try again later."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:372
+msgid "Could not reach DokimiAI SNS. The plugin will retry."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:373
+msgid "The connection key was not accepted. Please disconnect and connect again."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:374
+msgid "The server clock appears to be wrong. Please check the time settings of your server."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:375
+msgid "Receiving products from this plugin is turned off in the DokimiAI SNS console."
+msgstr ""
+
+#: includes/class-dokimiai-sns-admin.php:376
+msgid "DokimiAI SNS did not accept all of your products. See the DokimiAI SNS console for details."
+msgstr ""
+
+#. translators: %s: error code
+#: includes/class-dokimiai-sns-admin.php:382
+#, php-format
+msgid "Error: %s"
+msgstr ""
